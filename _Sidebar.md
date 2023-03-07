@@ -7,6 +7,8 @@
 
 # Infrastructure cloud
 
+- [Analyse du choix de l'infrastructure cloud](https://github.com/NathanGregoar/admin2-2022-2023/wiki/Analyse-du-choix-de-l'infrastructure-cloud)
+
 # Service web
 
 - [Analyse service web](https://github.com/NathanGregoar/admin2-2022-2023/wiki/Analyse-service-web)
