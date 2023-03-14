@@ -15,4 +15,4 @@
 
 # Service mail
 
-- [Analyse service mail](https://github.com/NathanGregoar/admin2-2022-2023/wiki/Analyse-service-web)
+- [Analyse service mail](https://github.com/NathanGregoar/admin2-2022-2023/wiki/Analyse-service-mail)
