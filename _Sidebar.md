@@ -3,7 +3,7 @@
 # Schéma
 
 - [Entreprise](https://github.com/NathanGregoar/admin2-2022-2023/wiki/Analyse-service-web)
-- [Prototype](https://github.com/NathanGregoar/admin2-2022-2023/wiki/Analyse-service-web)
+- [Prototype](https://github.com/NathanGregoar/admin2-2022-2023/wiki/Sch%C3%A9ma-prototype)
 
 # Infrastructure cloud
 
