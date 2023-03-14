@@ -31,19 +31,19 @@ Concernant la popularité des 2 technologies les plus connues, Apache et Nginx s
 
 ### Pour le site web vitrine :
 
-Comme demandé dans le cahier de charges, le site web vitrine sera réalisé en HTML et en CSS.
+  * Comme demandé dans le cahier de charges, le site web vitrine sera réalisé en HTML et en CSS.
 
 ### Pour le site web B2B :
 
-Comme demandé dans le cahier de charges, le site web B2B sera réalisé en PHP.
+  * Comme demandé dans le cahier de charges, le site web B2B sera réalisé en PHP.
 
 ### Pour la base de données :
 
-Comme demandé dans le cahier de charges, la base de données sera réalisé avec MySQL.
+  * Comme demandé dans le cahier de charges, la base de données sera réalisé avec MySQL.
 
 ### Pour le choix du serveur web :
 
-Nous avons choisi d'utiliser Apache 2 pour répondre aux besoins de notre client car il est suffisant en termes de trafic et de performances pour nos deux sites web. La configuration d'un serveur Apache est simple et nous pouvons retrouver beaucoup de documentation complète.
+  * Nous avons choisi d'utiliser Apache 2 pour répondre aux besoins de notre client car il est suffisant en termes de trafic et de performances pour nos deux sites web. La configuration d'un serveur Apache est simple et nous pouvons retrouver beaucoup de documentation complète.
 
 ## Eléments de configuration
 
