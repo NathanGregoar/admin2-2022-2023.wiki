@@ -20,7 +20,7 @@ Il existe 3 solutions connues:
 
 |          |        Open Source        | Virtual Hosting |             Compatibilité avec PHP             |         Trafic supporté         |          Configuration          |                     Chiffrement                    |
 |:--------:|:-------------------------:|-----------------|:----------------------------------------------:|:-------------------------------:|:-------------------------------:|:--------------------------------------------------:|
-|  Apache  | Oui (Maintenu par Apache) | Oui             |    Installation pour PHP en quelques étapes    | +- 10 000 requêtes par secondes |     Peu d'étapes nécessaire     | Possibilité de mettre en place un chiffrement fort |
+|  Apache  | Oui  | Oui             |    Installation pour PHP en quelques étapes    | +- 10 000 requêtes par secondes |     Peu d'étapes nécessaire     | Possibilité de mettre en place un chiffrement fort |
 |   Nginx  |            Oui            | Oui             | Manipulation de fichiers pour la configuration |      512 à 1024 connexions      |     Peu d'étapes nécessaire     |        Possibilité d'utiliser Let's encrypt        |
 | Lighttpd |            Oui            | Oui             |                 Utilise FastCGI                |      Optimisation possible      | Peu de module chargé par défaut |       Possibilité d'ajouter un certificat SSL      |
 
