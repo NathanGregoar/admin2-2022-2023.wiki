@@ -18,11 +18,11 @@ Il existe 3 solutions connues:
 
 ## Comparatif
 
-|          |        Open Source        |             Compatibilité avec PHP             |         Trafic supporté         |          Configuration          |                     Chiffrement                    |
-|:--------:|:-------------------------:|:----------------------------------------------:|:-------------------------------:|:-------------------------------:|:--------------------------------------------------:|
-|  Apache  | Oui (Maintenu par Apache) |    Installation pour PHP en quelques étapes    | +- 10 000 requêtes par secondes |     Peu d'étapes nécessaire     | Possibilité de mettre en place un chiffrement fort |
-|   Nginx  |            Oui            | Manipulation de fichiers pour la configuration |      512 à 1024 connexions      |     Peu d'étapes nécessaire     |        Possibilité d'utiliser Let's encrypt        |
-| Lighttpd |            Oui            |                 Utilise FastCGI                |      Optimisation possible      | Peu de module chargé par défaut |       Possibilité d'ajouter un certificat SSL      |
+|          |        Open Source        | Virtual Hosting |             Compatibilité avec PHP             |         Trafic supporté         |          Configuration          |                     Chiffrement                    |
+|:--------:|:-------------------------:|-----------------|:----------------------------------------------:|:-------------------------------:|:-------------------------------:|:--------------------------------------------------:|
+|  Apache  | Oui (Maintenu par Apache) | Oui             |    Installation pour PHP en quelques étapes    | +- 10 000 requêtes par secondes |     Peu d'étapes nécessaire     | Possibilité de mettre en place un chiffrement fort |
+|   Nginx  |            Oui            | Oui             | Manipulation de fichiers pour la configuration |      512 à 1024 connexions      |     Peu d'étapes nécessaire     |        Possibilité d'utiliser Let's encrypt        |
+| Lighttpd |            Oui            | Oui             |                 Utilise FastCGI                |      Optimisation possible      | Peu de module chargé par défaut |       Possibilité d'ajouter un certificat SSL      |
 
 Concernant la popularité des 2 technologies les plus connues, Apache et Nginx sont autant utilisé l'une que l'autres.
 ![](https://github.com/Parfondry/admin2-2022/raw/main/Image_wiki/web/ws-apache%2Cws-nginx.png)
