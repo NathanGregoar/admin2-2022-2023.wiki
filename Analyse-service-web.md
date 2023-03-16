@@ -18,13 +18,11 @@ Il existe 3 solutions connues:
 
 ## Comparatif
 
-|          | Open Source | Virtual Hosting | SSL | Docu. |             Compatibilité avec PHP             |                                              Trafic supporté                                             |          Configuration          |                     Chiffrement                    |
-|:--------:|:-----------:|:---------------:|:---:|:-------------:|:----------------------------------------------:|:--------------------------------------------------------------------------------------------------------:|:-------------------------------:|:--------------------------------------------------:|
-|  Apache  |     Oui     |       Oui       | Oui |      Oui      |    Installation pour PHP en quelques étapes    |                                      +- 10 000 requêtes par secondes                                     |     Peu d'étapes nécessaire     | Possibilité de mettre en place un chiffrement fort |
-|   Nginx  |     Oui     |       Oui       | Oui |      Oui      | Manipulation de fichiers pour la configuration |                                           512 à 1024 connexions                                          |     Peu d'étapes nécessaire     |        Possibilité d'utiliser Let's encrypt        |
-| Lighttpd |     Oui     |       Oui       | Oui |      Peu      |       Utilise FastCGI (Voir ci-dessous)        | Optimisation possible grâce à : Mise en cache, compression de données, limitation de bande passante, ... | Peu de module chargé par défaut |       Possibilité d'ajouter un certificat SSL      |
-
-grâce à : Mise en cache, compression de données, limitation de bande passante, ...      | Peu de module chargé par défaut |       Possibilité d'ajouter un certificat SSL      |
+|          | Open Source | Virtual Hosting | SSL |             Compatibilité avec PHP             |                                              Trafic supporté                                             |          Configuration          |                     Chiffrement                    |
+|:--------:|:-----------:|:---------------:|:---:|:----------------------------------------------:|:--------------------------------------------------------------------------------------------------------:|:-------------------------------:|:--------------------------------------------------:|
+|  Apache  |     Oui     |       Oui       | Oui |    Installation pour PHP en quelques étapes    |                                      +- 10 000 requêtes par secondes                                     |     Peu d'étapes nécessaire     | Possibilité de mettre en place un chiffrement fort |
+|   Nginx  |     Oui     |       Oui       | Oui | Manipulation de fichiers pour la configuration |                                           512 à 1024 connexions                                          |     Peu d'étapes nécessaire     |        Possibilité d'utiliser Let's encrypt        |
+| Lighttpd |     Oui     |       Oui       | Oui |       Utilise FastCGI (Voir ci-dessous)        | Optimisation possible grâce à : Mise en cache, compression de données, limitation de bande passante, ... | Peu de module chargé par défaut |       Possibilité d'ajouter un certificat SSL      |
 
 * FastCGI : Protocole de communication entre un serveur web et un programme externe, souvent utilisé pour améliorer les performances des sites web dynamiques, et il est compatible avec PHP.
 
