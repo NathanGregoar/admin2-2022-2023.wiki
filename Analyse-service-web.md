@@ -18,7 +18,7 @@ Il existe 3 solutions connues:
 
 ## Comparatif
 
-|          | Open Source | Virtual Hosting | SSL | Documentation |             Compatibilité avec PHP             |                                              Trafic supporté                                             |          Configuration          |                     Chiffrement                    |
+|          | Open Source | Virtual Hosting | SSL | Docu. |             Compatibilité avec PHP             |                                              Trafic supporté                                             |          Configuration          |                     Chiffrement                    |
 |:--------:|:-----------:|:---------------:|:---:|:-------------:|:----------------------------------------------:|:--------------------------------------------------------------------------------------------------------:|:-------------------------------:|:--------------------------------------------------:|
 |  Apache  |     Oui     |       Oui       | Oui |      Oui      |    Installation pour PHP en quelques étapes    |                                      +- 10 000 requêtes par secondes                                     |     Peu d'étapes nécessaire     | Possibilité de mettre en place un chiffrement fort |
 |   Nginx  |     Oui     |       Oui       | Oui |      Oui      | Manipulation de fichiers pour la configuration |                                           512 à 1024 connexions                                          |     Peu d'étapes nécessaire     |        Possibilité d'utiliser Let's encrypt        |
