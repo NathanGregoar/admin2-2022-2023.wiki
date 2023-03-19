@@ -47,7 +47,9 @@ Ce diagramme montre la tendance historique du pourcentage de sites web utilisant
 
 ### Pour le choix du serveur web :
 
-  * Nous avons choisi d'utiliser Apache 2 pour répondre aux besoins de notre client car il est suffisant en termes de trafic et de performances pour nos deux sites web. La configuration d'un serveur Apache est simple et nous pouvons retrouver beaucoup de documentation complète.
+  * Nous avons décidé d'utiliser Apache2 comme serveur web. Il permet un déploiement facile pour nos sites web. Nginx à besoin d'extension supplémentaire pour s'occuper du déploiement de sites web dynamique. Lighttpd est le moins documenté et est plus compliqué à configurer car il y a moins de modules existant que pour Apache et Nginx.
+
+Apache2 permets également de s'adapter aux différents besoins et offre une personnalisation complète sur les serveurs web. 
 
 ## Eléments de configuration
 
