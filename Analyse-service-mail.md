@@ -8,8 +8,9 @@ Ces adresses mail sont :
 
 # Identification et comparaison des solutions possibles
 * A. Postfix : transfert de mail via SMTP, un des plus utilisé et est le serveur de messagerie par défaut sur plusiseurs systèmes Unix. 
-* B. Sendmail : Lent, maintenance assez complexe en comparaison à Postfix.
-* C. Dovecot : Serveur Imap et POP3 conçu pour les système Unix avec pour but premier la sécuité. Simple à utiliser et à configurer
+* B. MailU: Complet, simple à implémenter et à maintenir, comprend les service Imap et SMTP.
+* C. Sendmail : Lent, maintenance assez complexe en comparaison à Postfix.
+* D. Dovecot : Serveur Imap et POP3 conçu pour les système Unix avec pour but premier la sécurité. Simple à utiliser et à configurer
 
 # Comparatif
 | Solution |Prix par an  	|Protocole|  Avantages|   Inconvénients|
