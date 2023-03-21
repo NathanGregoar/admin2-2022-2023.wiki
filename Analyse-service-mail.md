@@ -13,11 +13,11 @@ Ces adresses mail sont :
 * D. Dovecot : Serveur Imap et POP3 conçu pour les système Unix avec pour but premier la sécurité. Simple à utiliser et à configurer
 
 # Comparatif
-| Solution |Prix par an  	|Protocole|  Avantages|   Inconvénients|
-|---   |---	|---	|---	|---	|
-| Postfix|   Gratuit |   	SMTP |   Très bonne sécurité, Documentation disponible pour la configuration	|   Ne prends que le protocole SMTP en charge	|
-|Sendmail|  Gratuit  	|   	SMTP |   Configuration aisé	|   Niveau de sécurité faible	|
-| Dovecot|   Gratuit 	|   	IMAP POP3|   Axé sur la sécurité	|   Nécéssite l'installation de Postfix au préalable	|
+| Solution |Prix par an  	|Protocole|  Avantages|   Inconvénients| Type de service
+|---   |---	|---	|---	|---	| ---   |
+| Postfix|   Gratuit |   	SMTP |   Très bonne sécurité, Documentation disponible pour la configuration	|   Ne prends que le protocole SMTP en charge	| Envoie de mail
+|Sendmail|  Gratuit  	|   	SMTP |   Configuration aisé	|   Niveau de sécurité faible	| Envoie de mail
+| Dovecot|   Gratuit 	|   	IMAP POP3|   Axé sur la sécurité	|   Nécéssite l'installation de Postfix au préalable	| Réception de mail
 
 
 
