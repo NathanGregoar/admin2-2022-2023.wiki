@@ -13,13 +13,13 @@ Ces adresses mail sont :
 * D. Dovecot : Open Source, il permet de stocker et d'accéder aux mails des utilisateurs. Il nécessite un serveur SMTP pour fonctionner, celui ce ne prenant en charge que les protocoles IMAP et POP3. Dovecot est connu pour sa sécurité, il est modulaire ce qui permet de le configurer et personnaliser.
 * E Cyrus IMAP : Alternative à Dovecot, il prend en charge les protocoles IMAP, POP3 et SMTP. Il est fiable performant et dispose d'une architecture modulaire et gestion efficace de la mémoire pour optimiser la de manière efficace les ressources. Il permet également de mettre en place les protocoles SSL et TLS pour garantir la sécurité.
 # Comparatif
-| Solution |Prix par an  	|Protocole|  Avantages|   Inconvénients| Type de protocol
+| Solution |Prix par an  	|Protocole|  Avantages|   Inconvénients| Type de protocol | open source
 |---   |---	|---	|---	|---	| ---   |
-| Postfix|   Gratuit |   	SMTP |   Très bonne sécurité, Documentation disponible pour la configuration, très fiable connu pour savoir gérer de gros volumes	|   Ne prends que le protocole SMTP en charge	| Envoie de mail
-|Sendmail|  Gratuit  	|   	SMTP |   Configuration aisé	|   Niveau de sécurité faible	| Envoie de mail
-|MailU|  Gratuit  	|   	SMTP |   Configuration aisé	|   Niveau de sécurité faible	| Envoie de mail
-| Dovecot|   Gratuit 	|   	IMAP POP3|   Axé sur la sécurité	|   Nécéssite l'installation de Postfix au préalable	| Réception de mail
-| Cyrus|   Gratuit 	|   	IMAP/IMAP-S, JMAP, POP3/POP3-S or KPOP3|  Sécurité, fiabilité, optimisation des performances	|  Difficile d'installation, demande de l'expérience	| Réception et envoie de mail
+| Postfix|   Gratuit |   	SMTP |   Très bonne sécurité, Documentation disponible pour la configuration, très fiable connu pour savoir gérer de gros volumes	|   Ne prends que le protocole SMTP en charge	| Envoie de mail | oui
+|Sendmail|  Gratuit  	|   	SMTP |   Configuration aisé	|   Niveau de sécurité faible	| Envoie de mail |oui
+|MailU|  Gratuit  	|   	SMTP |   Configuration aisé	|   Niveau de sécurité faible	| Envoie de mail |oui
+| Dovecot|   Gratuit 	|   	IMAP POP3|   Axé sur la sécurité	|   Nécéssite l'installation de Postfix au préalable	| Réception de mail |oui
+| Cyrus|   Gratuit 	|   	IMAP/IMAP-S, JMAP, POP3/POP3-S or KPOP3|  Sécurité, fiabilité, optimisation des performances	|  Difficile d'installation, demande de l'expérience	| Réception et envoie de mail | oui
 
 
 # Choix, descriptif précis et justification de la solution
