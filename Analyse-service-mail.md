@@ -35,8 +35,12 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 - [ ] Envoyer/Recevoir des mails vers l'extérieur
 
 Sources:
-* https://fr.wikipedia.org/wiki/Postfix
-* https://doc.ubuntu-fr.org/postfix
-* https://fr.wikipedia.org/wiki/Sendmail
-* https://fr.wikipedia.org/wiki/Dovecot
-* https://www.dovecot.org/
+* OpenAI. About OpenAI. https://openai.com/about/
+* Wikipédia, Postfix. Dans Wikipédia, l'encyclopédie libre. Récupéré le 5 mars 2023, à partir de https://fr.wikipedia.org/wiki/Postfix
+* doc.ubuntu-fr, Postfix. Dans ubuntu-fr. Récupéré le 5 mars 2023, à partir de https://doc.ubuntu-fr.org/postfix
+* Wikipédia, Sendmail. Dans Wikipédia, l'encyclopédie libre. Récupéré le 5 mars 2023, à partir de https://fr.wikipedia.org/wiki/Sendmail
+* Wikipédia, Dovecot. Dans Wikipédia, l'encyclopédie libre. Récupéré le 5 mars 2023, à partir de https://fr.wikipedia.org/wiki/Dovecot
+* AlternativeTo. Cyrus IMAP alternatives. Récupéré le 20 mars 2023, à partir de https://alternativeto.net/software/cyrus-imap/about/
+* Dovecot. Dovecot - Secure IMAP and POP3 email server. Récupéré le 6 mars 2023, à partir de https://www.dovecot.org/
+* Mailu. Mailu: Free and open source mail server. Récupéré le 20 mars 2023, à partir de https://mailu.io/1.9/
+
