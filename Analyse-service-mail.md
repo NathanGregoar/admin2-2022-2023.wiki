@@ -14,7 +14,7 @@ Ces adresses mail sont :
 * E Cyrus IMAP : Alternative à Dovecot, il prend en charge les protocoles IMAP, POP3 et SMTP. Il est fiable performant et dispose d'une architecture modulaire et gestion efficace de la mémoire pour optimiser la de manière efficace les ressources. Il permet également de mettre en place les protocoles SSL et TLS pour garantir la sécurité.
 # Comparatif
 | Solution |Prix par an  	|Protocole|  Avantages|   Inconvénients| Type de protocol | open source
-|---   |---	|---	|---	|---	| ---   |
+|---   |---	|---	|---	|---	| ---   | --- |
 | Postfix|   Gratuit |   	SMTP |   Très bonne sécurité, Documentation disponible pour la configuration, très fiable connu pour savoir gérer de gros volumes	|   Ne prends que le protocole SMTP en charge	| Envoie de mail | oui
 |Sendmail|  Gratuit  	|   	SMTP |   Configuration aisé	|   Niveau de sécurité faible	| Envoie de mail |oui
 |MailU|  Gratuit  	|   	SMTP |   Configuration aisé	|   Niveau de sécurité faible	| Envoie de mail |oui
