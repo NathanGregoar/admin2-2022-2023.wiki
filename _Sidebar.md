@@ -7,11 +7,11 @@
 
 # Analyses
 
-- [Analyse du choix de l'infrastructure cloud](https://github.com/NathanGregoar/admin2-2022-2023/wiki/Analyse-du-choix-de-l'infrastructure-cloud)
+- [Choix de l'infrastructure cloud](https://github.com/NathanGregoar/admin2-2022-2023/wiki/Analyse-du-choix-de-l'infrastructure-cloud)
 
-- [Analyse service web](https://github.com/NathanGregoar/admin2-2022-2023/wiki/Analyse-service-web)
+- [Service web](https://github.com/NathanGregoar/admin2-2022-2023/wiki/Analyse-service-web)
 
-- [Analyse service mail](https://github.com/NathanGregoar/admin2-2022-2023/wiki/Analyse-service-mail)
+- [Service mail](https://github.com/NathanGregoar/admin2-2022-2023/wiki/Analyse-service-mail)
 
 # Documentations
 
