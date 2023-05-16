@@ -121,5 +121,6 @@ pour lancer tcpdump.
 
 
 # Sources
-* https://neptunet.fr/messagerie-debian/ 
-* https://www.postfix.org/DEBUG_README.html
+* NeptuneT. (2023, mai 15). Titre de la page. Récupéré de https://neptunet.fr/messagerie-debian/
+* Postfix.org (2023, mai 15). Titre de la page. Récupéré de https://www.postfix.org/DEBUG_README.html
+* Postfix.org (2023, mai 15). Titre de la page. Récupéré de https://www.postfix.org/documentation.html
