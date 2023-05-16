@@ -19,7 +19,7 @@
 
 - [DNS externe](https://github.com/NathanGregoar/admin2-2022-2023/wiki/R%C3%A9seau-interne)
 
-- [Web externe](https://github.com/NathanGregoar/admin2-2022-2023/wiki/R%C3%A9seau-interne)
+- [Web externe](https://github.com/NathanGregoar/admin2-2022-2023/wiki/Web-externe)
 
 - [Mail externe](https://github.com/NathanGregoar/admin2-2022-2023/wiki/Documentation-mail-externe)
 
