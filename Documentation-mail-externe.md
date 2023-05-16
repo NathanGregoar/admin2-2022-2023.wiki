@@ -97,7 +97,7 @@ L'utilisateur pourra rentre utiliser l'interface mutt en lançant la commande su
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
-* Les logs de Postfix qui se trouvent dans le dossier /var/log/postfix.log
+* Les logs de Postfix qui se trouvent dans le dossier /var/log/mail.log
 * Les logs de dovecotqui se trouvent dans le dossier /var/log/dovecot.log
 * Netstat : affiche toutes les connexions TCP actives et les ports TCP et UDP sur lesquels l'ordinateur écoute. (apt install net-tools)
 * ps -A: Affichage des processus qui tournent sur la machine.
