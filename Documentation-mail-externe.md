@@ -107,7 +107,7 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 * la commande mail qui permet l'envoie de mail simple afin de tester les envoies
 * telnet (apt install telnet)
 
-apt-get install -y mailutils
+* apt-get install -y mailutils
 
 * tcpdump : Alternative à Wireshark en ligne de commande.
 
