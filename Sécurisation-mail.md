@@ -31,6 +31,5 @@
 ### Sources
 Wikipedia(2023, May 15). Secure SMTP. https://en.wikipedia.org/wiki/Secure_SMTP
 installerunserveur(2023, May 15). configurer-spf-et-dkim. https://www.installerunserveur.com/configurer-spf-et-dkim 
-howtoforger(2023, May 15). configure-postfix-to-use-smtps. https://www.howtoforge.com/tutorial/configure-postfix-to-use-smtps/
 assets.barracuda.com(2023, May 15). https://assets.barracuda.com/assets/docs/dms/eBook_email-threats_fr-FR.pdf
 
