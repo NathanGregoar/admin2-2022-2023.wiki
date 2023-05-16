@@ -29,7 +29,8 @@
   * Générez une clé publique et nous l'avons ajouter à la suite du RR SPF dans le serveur bind9.
 
 ### Sources
-Wikipedia(2023, May 15). Secure SMTP. https://en.wikipedia.org/wiki/Secure_SMTP
-installerunserveur(2023, May 15). configurer-spf-et-dkim. https://www.installerunserveur.com/configurer-spf-et-dkim 
-assets.barracuda.com(2023, May 15). https://assets.barracuda.com/assets/docs/dms/eBook_email-threats_fr-FR.pdf
+* Wikipedia(2023, May 15). Secure SMTP. https://en.wikipedia.org/wiki/Secure_SMTP
+* installerunserveur(2023, May 15). configurer-spf-et-dkim. https://www.installerunserveur.com/configurer-spf-et-dkim 
+* assets.barracuda.com(2023, May 15). https://assets.barracuda.com/assets/docs/dms/eBook_email-threats_fr-FR.pdf
+* ChatGpt(2023, May 16) https://chat.openai.com/
 
