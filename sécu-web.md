@@ -33,3 +33,6 @@ Un contrôle d'accès est essentiel pour gérer l'accès aux contenus en fonctio
 * Maintenir régulièrement à jour les logiciels utilisés.
 
 * Mettre en place un second serveur qui permet de remplacer le serveur principal en cas d'attaque sur celui-ci.
+
+## Solution mise en place
+
