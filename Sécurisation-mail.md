@@ -18,7 +18,7 @@
 
 ## Contre mesure mise en place:
 ### Chiffrements des mails
-* pour que les mails soient envoyés chiffrés nous avons installer un certificat SSL grâce à certbot.
+* pour que les mails soient envoyés chiffrés nous avons installer un certificat SSL grâce à openSSl.
 
 
 ### Installation de SPF et DKIM 
