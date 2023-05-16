@@ -113,9 +113,9 @@ apt-get install -y mailutils
 
 comment installer tcpdump ?
 
-`apt-get install tcpdump`
+* apt-get install tcpdump`
 
-pour lancer tcpdump.
+* pour lancer tcpdump.
 
 `tcpdump -i [nom de l'interface sur laquelle on veut une capture]`
 
