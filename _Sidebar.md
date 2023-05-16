@@ -17,6 +17,10 @@
 
 - [Réseau interne](https://github.com/NathanGregoar/admin2-2022-2023/wiki/R%C3%A9seau-interne)
 
+- [DNS externe](https://github.com/NathanGregoar/admin2-2022-2023/wiki/R%C3%A9seau-interne)
+
+- [Web externe](https://github.com/NathanGregoar/admin2-2022-2023/wiki/R%C3%A9seau-interne)
+
 - [Mail externe](https://github.com/NathanGregoar/admin2-2022-2023/wiki/Documentation-mail-externe)
 
 # Sécurisations
