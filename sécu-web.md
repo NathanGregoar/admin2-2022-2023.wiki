@@ -1,3 +1,5 @@
+Grégoire Nathan
+
 # Sécurisation du service web
 
 ## Les différentes attaques possibles
