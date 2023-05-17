@@ -2,9 +2,9 @@
 
 ## Sites de l'entreprise Woodytoys
 
-Site vitrine : www.m2-5.ephec-ti.be
+Site vitrine : http://www.m2-5.ephec-ti.be
 
-Site B2B : b2b.m2-5.ephec-ti.be
+Site B2B : http://b2b.m2-5.ephec-ti.be
 
 ## Disposition des fichiers de configurations
 
