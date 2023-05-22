@@ -38,3 +38,6 @@ Un contrôle d'accès est essentiel pour gérer l'accès aux contenus en fonctio
 
 ## Solution mise en place
 
+HTTPS : Sécurise les communications entre un client et un serveur web en utilisant un certificat SSL. Il garantit la confidentialité et l'intégrité des données échangées, protégeant les informations sensibles des utilisateurs contre les attaques.
+
+En mettant en place HTTPS, les sites web renforcent la confiance des utilisateurs et offrent une expérience en ligne plus sécurisée.
