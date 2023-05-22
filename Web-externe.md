@@ -56,3 +56,33 @@ Ajouter `"nom de domaine".m2-.ephec-ti.be`
 Pour configurer le serveur apache, il est important de modifier le fichier apache2.conf. Dans notre cas, nous utilisons la configuration de base car il répond à nos besoins. Nous ajoutons simplement les configurations spécifiques des Virtual Hosts.
 
 Ensuite, copier le fichier apache2.conf dans la configuration de votre Dockerfile : `COPY ./config/apache2.conf /etc/apache2/`
+
+## Troubleshooting
+
+1) Vérifier les logs Apache :
+
+Consultez les fichiers de log dans `/var/log/apache2/` pour identifier les erreurs et les événements importants liés à Apache.
+
+2) Vérifiez la configuration Apache :
+
+Utilisez la commande `apachectl configtest` pour vérifier la validité de la configuration d'Apache.
+
+3) Vérifiez les permissions des fichiers / répertoires : 
+
+Assurez-vous que les fichiers et les répertoires utilisés par Apache ont les permissions correctes.
+
+4) Vérifiez les ports d'écoute : 
+
+Utilisez la commande `netstat -tuln` pour vérifier les ports TCP sur lesquels Apache écoute.
+
+5) Vérifiez les modules Apache : 
+
+Utilisez la commande `apachectl -M` pour vérifier les modules Apache activés.
+
+6) Vérifiez les DNS et la résolution des noms de domaine : 
+
+Assurez-vous que les noms de domaine sont correctement résolus vers l'adresse IP du serveur.
+
+7) Redémarrez Apache : 
+
+Après avoir apporté des modifications, redémarrez Apache pour les appliquer avec la commande `systemctl restart apache2` si vous n'utilisez pas Docker. Sinon, relancer votre container avec la commande `docker-compose up -d`.
