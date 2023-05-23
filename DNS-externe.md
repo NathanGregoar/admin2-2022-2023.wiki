@@ -37,9 +37,6 @@ Commandes utiles pour la mise en place du service et voir son état
 
 `apt-get install bind9`
 
-## named.conf
-
-
 ## fichiers de zone
 
 Lors de l'ajout d'une nouvelle zone il faut bien configurer le $ORIGIN qui sera le nom de la zone.
