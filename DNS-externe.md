@@ -11,7 +11,7 @@ Dans notre dossier DNS nous avons configurer les fichiers suivants pour correspo
  
 # Maintenance
 
-## commandes utiles
+Commandes utiles pour la mise en place du service et voir son état
 
 * Lancer le service bind9.
 `service named start` ou named -g -& (-& permet de lancer le service en arrière plan)
