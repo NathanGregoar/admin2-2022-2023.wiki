@@ -1,6 +1,7 @@
 # Organisation des configurations 
 
-Dans le dossier configFilesMail Dns on peut retrouver.
+Pour configurer et utiliser correctement notre serveur mail nous avons du configurer plusieurs fichier différents dont les plus importants sont ceux-ci.
+On peut les retrouver dans le dossier MAIL.
 
 * le fichier main.cf : Il s'agit du fichier principal de configuration de postfix
 
