@@ -37,8 +37,6 @@ Commandes utiles pour la mise en place du service et voir son état
 
 `apt-get install bind9`
 
-# ajouter/supprimer/modifier
-
 ## named.conf
 
 
