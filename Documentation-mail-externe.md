@@ -61,8 +61,6 @@ mettez à jour Dovecot.
 ` apt-get upgrade Dovecot`
 
 
-# ajouter/supprimer/modifier
-
 ## Ajouter un utilisateur sur un post client
 
 ` adduser [nom de l'utilisateur] `
