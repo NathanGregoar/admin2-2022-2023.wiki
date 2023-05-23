@@ -17,7 +17,7 @@
 
 - [Réseau interne](https://github.com/NathanGregoar/admin2-2022-2023/wiki/R%C3%A9seau-interne)
 
-- [DNS externe](https://github.com/NathanGregoar/admin2-2022-2023/wiki/R%C3%A9seau-interne)
+- [DNS externe](https://github.com/NathanGregoar/admin2-2022-2023/wiki/DNS-externe)
 
 - [Web externe](https://github.com/NathanGregoar/admin2-2022-2023/wiki/Web-externe)
 
