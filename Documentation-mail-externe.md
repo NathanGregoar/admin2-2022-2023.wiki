@@ -41,6 +41,7 @@ Mettez à jour Dovecot.
 ` apt-get upgrade Dovecot`
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
+Voici les démarches à suivre pour pouvoir mettre correctement à jour les différents services:
 
 Arrêtez le service Postfix.
 
