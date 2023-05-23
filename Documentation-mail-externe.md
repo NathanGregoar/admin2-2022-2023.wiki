@@ -14,6 +14,7 @@ Dans le container, tout les fichiers de configuration seront ajoutés dans le do
 # Maintenance
 
 ## commandes utiles
+Voici quelques commandes utiles que nous avons du utiliser pour installer et configurer correctement notre serveur
 
 Installer Postfix.
 `apt-get install Postfix`
