@@ -5,7 +5,7 @@
 * Permet d'ajuster rapidement ses ressources, augmenter ou diminuer la rapidité de calcul ou l'espace de stockage.
 * Fiabilité élevée, AWS à une infrastructure mondiale étendue, avec des centres dans plusieurs partie du monde, offrant un temps d'arrêt réduit grâce à cette redondance.
 * Sécurité, AWS met en place une sécurité avancée pour protéger les données et applications. Ils proposent entre autre, l'authentification double facteur, gestion des clés, chiffrement.
-<br>
+
 Inconvénients  
  * Très complexes à prendre en main, au vu de la diversité des service proposée chez AWS, l'apprentisage pour une utilisation et configuration optimale est assez longue et compliquée.
  * Dépendance à AWS, vu qu'il proposent tout les service, en cas de changement d'hébergeur la migrations des données peut être plus complexe.
@@ -23,7 +23,6 @@ Inconvéninents
 *  Dépendance à Azure, vu qu'il proposent tout les service, en cas de changement d'hébergeur la migrations des données peut être plus complexe.
 
 ## DigitalOcean
-<br>
 Avantages : 
 * Simplicité d'utilisation : DigitalOcean se distingue par sa simplicité d'utilisation. Leur interface utilisateur conviviale et leur documentation détaillée facilitent la création, la configuration et la gestion des ressources cloud.
 * Mise en place rapide : Déploiement rapidement des serveurs virtuels en quelques minutes. Ce qui permet de gagner du temps lors du déploiement de nouvelles applications ou de la mise à jour des ressources existantes.
