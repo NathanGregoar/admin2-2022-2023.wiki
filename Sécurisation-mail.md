@@ -32,9 +32,9 @@
 |---   |---	|---	|---	|---	|
 | SPAM |   Forte|  Moyen	|   Moyen	|   BlackList	| 
 |Phishing|  Forte |  Fort |   Fort	|   SPF	| 
-|Usurpation d'identité|  Moyenne |   	Fort	|   Configuration aisé	|   Chiffrement, utilisation de clés	|
-| SMTP non chiffré|   Faible|   	Fort	   Axé sur la sécurité	|   SMTPS 	|
-| Vol de mot de passe |   Moyenne|   	Fort	|  Forcer des mots de passe forts	| 
+|Usurpation d'identité|  Moyenne |   	Fort	|   Fort	|   Chiffrement, utilisation de clés	|
+| SMTP non chiffré|   Faible|   	Fort	   | Fort	|   SMTPS 	|
+| Vol de mot de passe |   Moyenne|   	Fort	|  Fort	| Forcer des mots de passe forts |
 
 ### Sources
 * Wikipedia(2023, May 15). Secure SMTP. https://en.wikipedia.org/wiki/Secure_SMTP
