@@ -14,7 +14,7 @@ Replay attack : Envoi répété de requêtes dans de courts intervalles de temps
 
 2) Injection SQL
 
-L'injection SQL est une attaque visant à accéder et modifier une base de données en exploitant les vulnérabilités d'un site web. Cela se produit lorsque le site ne protège pas correctement les formulaires contre les commandes et caractères spéciaux malveillants. Les attaquants injectent du code SQL dans les flux de données pour manipuler la base de données à distance. Utiliser des ORM qui intéragissent avec la base de données permet d'empêcher les attaques d'injections SQL. 
+L'injection SQL est une attaque visant à accéder et modifier une base de données en exploitant les vulnérabilités d'un site web. Cela se produit lorsque le site ne protège pas correctement les formulaires contre les commandes et caractères spéciaux malveillants. Les attaquants injectent du code SQL dans les flux de données pour manipuler la base de données à distance. Utiliser des ORM qui interagissent avec la base de données permet d'empêcher les attaques d'injections SQL. 
 
 3) HTTP
 
@@ -39,6 +39,16 @@ Un contrôle d'accès est essentiel pour gérer l'accès aux contenus en fonctio
 * Maintenir régulièrement à jour les logiciels utilisés.
 
 * Mettre en place un second serveur qui permet de remplacer le serveur principal en cas d'attaque sur celui-ci.
+
+# Tableau des risques
+| Menace |Probabilité  	|Impact|  Estimation du risque|   Contre mesure| 
+|---   |---	|---	|---	|---	|
+| DOS/DDOS|   Forte|  Moyen	|   Moyen	|   FireWall | 
+|Injection SQL|  Forte |  Fort |   Fort	|   Utilisation ORM | 
+|HTTP|  Moyenne |   	Fort	|   Faible |   Chiffrement, utilisation de certificat HTTPS	|
+| Brocken accès control|   Faible|   	Fort	   | Fort	|   contrôle d'accès |
+| Attaques de force brute |   Forte|   	Fort	|  Fort	| Forcer des mots de passe forts |
+| Vol de session |   Moyenne|   	Fort	|  Fort	| Chiffrement, utilisation de certificat HTTPS |
 
 ## Solution mise en place
 
