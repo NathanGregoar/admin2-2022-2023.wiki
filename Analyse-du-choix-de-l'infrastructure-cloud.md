@@ -18,6 +18,7 @@ Les services Microsoft Azure ont comme avantages
 * Large gamme de service comme le stockage, base de données ou l'intelligence artificielle
 * Intégration des outils Microsoft, si on utilise déjà un ou des services Microsoft comme Windows Server, Active Directry, etc... Azure assure un intégration aisé de ces outils.
 * Sécurité avancée : Azure offre des fonctionnalités de sécurité avancées, telles que le chiffrement des données au repos et en transit, la gestion des identités et des accès à fin de garantir la sécurité des données et des applications.
+
 Inconvéninents  
 * Complexité initiale : il peut y avoir un apprentissage initiale complexe pour comprendre et configurer correctement l'infrastructure Azure. La gestion des ressources peut égalament être complexe, en particulier pour les déploiements.
 *  Dépendance à Azure, vu qu'il proposent tout les service, en cas de changement d'hébergeur la migrations des données peut être plus complexe.
@@ -27,7 +28,8 @@ Avantages :
 * Simplicité d'utilisation : DigitalOcean se distingue par sa simplicité d'utilisation. Leur interface utilisateur conviviale et leur documentation détaillée facilitent la création, la configuration et la gestion des ressources cloud.
 * Mise en place rapide : Déploiement rapidement des serveurs virtuels en quelques minutes. Ce qui permet de gagner du temps lors du déploiement de nouvelles applications ou de la mise à jour des ressources existantes.
 * Performances solides :  Les serveurs étant basés sur des disques SSD ceci se traduit par des performances rapides et fiables pour les applications hébergées. Leur réseau est également réputé pour sa stabilité et sa faible latence.
-Inconvénients :
+
+Inconvénients 
 * Gamme de services limitée : En comparaison avec WS ou Azure, DigitalOcean offre une gamme de services plus limitée. Bien qu'ils proposent des services essentiels tels que les serveurs virtuels, le stockage et les bases de données, ils n'ont pas autant de diversité.
 * Fléxibilité: En simplifiant les configurations pour les rendre plus conviviales cela peut limiter certaines options de personnalisation avancées disponibles dans d'autres plateformes cloud.
 
