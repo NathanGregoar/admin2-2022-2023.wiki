@@ -49,4 +49,4 @@ Dans le but de se protéger de plusieurs problèmes de sécurité liés au proto
 >    `file "l1-1.ephec-ti.be.signed";`
 > `}`<br>
 
-**6. Tout devrait être opérationnel. Faite un restart de votre bind ou de votre container puis tester avec la commande dig ou un mxtool. Voici deux exemples.<br>**
+**6. Une fois ces étapes faites, effectuer un restart du container Docker puis tester à l'aide de la commande dig ou un mxtool
