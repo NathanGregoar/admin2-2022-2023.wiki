@@ -8,7 +8,6 @@
 ## Contre mesures:
 * Une des solutions pour se protéger de plusieurs des risques liés aux mails est le filtrages. Par exemple, la mise en place d'une Black liste et d'une White liste permet d'identifier l'ip d'un spammeurs, de le mettre sur la première liste et ainsi ne plus recevoir de mails de cette source.
 * Il existe aussi plusieurs système comme S/MIME permettant la protection des données d'un mail en les cryptant.
-
 * Sender Policy Framework (SPF) : un enregistrement DNS qui indique les hôtes autorisés à envoyer des e-mails pour un certain domaine.
 * DomainKeys Identified Mail (DKIM) : l’authentification par clé cryptographique du nom de domaine de l’expéditeur d’un e-mail, avec la clé publique stockée sur un serveur DNS.
 * Domain-based Message Authentication, Reporting & Conformance (DMARC) : un enregistrement DNS qui indique publiquement que votre serveur mail supporte SPF et DKIM.
@@ -27,6 +26,15 @@
   * spécifier les hôtes de confiance dans le fichier "/etc/opendkim/TrustedHosts"
   * Créer un keyTable avec le fichier "/etc/opendkim/KeyTable"
   * Générez une clé publique et nous l'avons ajouter à la suite du RR SPF dans le serveur bind9.
+
+# Tableau des risques
+| Menace |Probabilité  	|Impact|  Estimation du risque|   Contre mesure| 
+|---   |---	|---	|---	|---	|
+| SPAM |   Forte|  Moyen	|   Moyen	|   BlackList	| 
+|Phishing|  Forte |  Fort |   Fort	|   SPF	| 
+|Usurpation d'identité|  Moyenne |   	Fort	|   Configuration aisé	|   Chiffrement, utilisation de clés	|
+| SMTP non chiffré|   Faible|   	Fort	   Axé sur la sécurité	|   SMTPS 	|
+| Vol de mot de passe |   Moyenne|   	Fort	|  Forcer des mots de passe forts	| 
 
 ### Sources
 * Wikipedia(2023, May 15). Secure SMTP. https://en.wikipedia.org/wiki/Secure_SMTP
