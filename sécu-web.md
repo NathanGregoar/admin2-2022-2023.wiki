@@ -56,4 +56,4 @@ HTTPS : Sécurise les communications entre un client et un serveur web en utilis
 
 En mettant en place HTTPS, les sites web renforcent la confiance des utilisateurs et offrent une expérience en ligne plus sécurisée.
 Nous avons mis en place HTTPS à l'aide de zeroSSL, pour ce faire nous avons du nous créer un compte sur zeroSSL pour pouvoir générer une demande de certificat. Notre domaine à du être vérifier par zeroSSL via un enregistrement DNS, cela leur permet de s'assurer que nous sommes bien propriétaire du domaine.
-Une fois la vérification effectuer nous recevons alors le certificat, il ne reste alors plus qu'a préciser le chemin vers ce certificat dans le fichier "ssl.conf".
+Une fois la vérification effectuer nous recevons alors le certificat, il ne reste alors plus qu'a préciser le chemin vers ce certificat et le copier grâce au Dockerfile dans le fichier "etc/ssl/ et etc/ssl/private/".
