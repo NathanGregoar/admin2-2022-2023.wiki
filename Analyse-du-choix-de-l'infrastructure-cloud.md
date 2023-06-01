@@ -1,6 +1,6 @@
 ## Solutions possibles
 
-## AWS
+### AWS
 
 * Permet d'ajuster rapidement ses ressources, augmenter ou diminuer la rapidité de calcul ou l'espace de stockage.
 * Fiabilité élevée, AWS à une infrastructure mondiale étendue, avec des centres dans plusieurs partie du monde, offrant un temps d'arrêt réduit grâce à cette redondance.
