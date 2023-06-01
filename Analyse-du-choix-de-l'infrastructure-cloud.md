@@ -1,4 +1,4 @@
-## Solutions possibles
+# Solutions possibles
 
 ### AWS
 
@@ -32,7 +32,7 @@ Inconvénients :
 * Gamme de services limitée : En comparaison avec WS ou Azure, DigitalOcean offre une gamme de services plus limitée. Bien qu'ils proposent des services essentiels tels que les serveurs virtuels, le stockage et les bases de données, ils n'ont pas autant de diversité.
 * Fléxibilité: En simplifiant les configurations pour les rendre plus conviviales cela peut limiter certaines options de personnalisation avancées disponibles dans d'autres plateformes cloud.
 
-### Notre choix c'est porté sur DigitalOcean
+# Notre choix c'est porté sur DigitalOcean
 
 * Pour la faciliter d'apprentissage en comparaison des autres services cité ci dessus. Il nous permettait également en tant qu'étudiant de bénéficier de crédits gartuits pour implémenter nos service. En ayant commencer le projet un peu en retard nous nous sommes également dirigé vers DigitalOcean et non Azure car nous avons appris qu'il bloquait le port 25 utile au service mail. Nous avons également trouve l'interface de DigitalOcean simple et efficace pour la configuration de base et obtenir le serveur.
 
