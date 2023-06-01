@@ -1,6 +1,6 @@
 ## Solutions possibles
 
-### AWS, Service proposé par la société Amazon, ils proposent plusieurs type de service dont EC2 pour les machines virtuelles ou S3 pour le stockage plus lent, d'image par exemple. 
+### AWS
 <br>
 Les services AWS ont comme avantages :
 * Permet d'ajuster rapidement ses ressources, augmenter ou diminuer la rapidité de calcul ou l'espace de stockage.
