@@ -1,7 +1,7 @@
 ## Solutions possibles
 
-### AWS
-<br>
+## AWS
+
 * Permet d'ajuster rapidement ses ressources, augmenter ou diminuer la rapidité de calcul ou l'espace de stockage.
 * Fiabilité élevée, AWS à une infrastructure mondiale étendue, avec des centres dans plusieurs partie du monde, offrant un temps d'arrêt réduit grâce à cette redondance.
 * Sécurité, AWS met en place une sécurité avancée pour protéger les données et applications. Ils proposent entre autre, l'authentification double facteur, gestion des clés, chiffrement.
@@ -10,10 +10,10 @@ Inconvénients
  * Très complexes à prendre en main, au vu de la diversité des service proposée chez AWS, l'apprentisage pour une utilisation et configuration optimale est assez longue et compliquée.
  * Dépendance à AWS, vu qu'il proposent tout les service, en cas de changement d'hébergeur la migrations des données peut être plus complexe.
  * LE coût peut vite s'avérer élevé, la tarification à l'utilisation est avantageuse mais elle peut aussi vite devenir importante lorsque l'on emploie plusieurs service avec une utilisation excessive
-<br>
 
-### Microsoft Azure
-<br>
+
+## Microsoft Azure
+
 Les services Microsoft Azure ont comme avantages 
 * Large gamme de service comme le stockage, base de données ou l'intelligence artificielle
 * Intégration des outils Microsoft, si on utilise déjà un ou des services Microsoft comme Windows Server, Active Directry, etc... Azure assure un intégration aisé de ces outils.
@@ -22,7 +22,7 @@ Inconvéninents
 * Complexité initiale : il peut y avoir un apprentissage initiale complexe pour comprendre et configurer correctement l'infrastructure Azure. La gestion des ressources peut égalament être complexe, en particulier pour les déploiements.
 *  Dépendance à Azure, vu qu'il proposent tout les service, en cas de changement d'hébergeur la migrations des données peut être plus complexe.
 
-### DigitalOcean
+## DigitalOcean
 <br>
 Avantages : 
 * Simplicité d'utilisation : DigitalOcean se distingue par sa simplicité d'utilisation. Leur interface utilisateur conviviale et leur documentation détaillée facilitent la création, la configuration et la gestion des ressources cloud.
