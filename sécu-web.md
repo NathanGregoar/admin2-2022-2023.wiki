@@ -12,21 +12,21 @@ Replay attack : Envoi répété de requêtes dans de courts intervalles de temps
 
 - Lorsque l'attaque provient de nombreuses machines zombies, on parle de DDOS (attaque distribuée par déni de service).
 
-2) Injection SQL
-
-L'injection SQL est une attaque visant à accéder et modifier une base de données en exploitant les vulnérabilités d'un site web. Cela se produit lorsque le site ne protège pas correctement les formulaires contre les commandes et caractères spéciaux malveillants. Les attaquants injectent du code SQL dans les flux de données pour manipuler la base de données à distance. Utiliser des ORM qui interagissent avec la base de données permet d'empêcher les attaques d'injections SQL. 
-
-3) HTTP
+2) HTTP
 
 Le protocole HTTP envoie les données en clair sur le réseau. N'importe qui se placent entre l'utilisateur et le serveur web pourrait récupérer les requêtes qui y sont envoyées et en faire ce qu'ils en souhaitent. HTTPS est donc obligatoire à mettre en place.
 
-4) Brocken accès control
+3) Brocken accès control
 
 Un contrôle d'accès est essentiel pour gérer l'accès aux contenus en fonction des autorisations. En l'absence de cette protection, des failles de sécurité peuvent être exploitées par des attaquants. Ils peuvent ainsi accéder à des fonctionnalités ou des données non autorisées, comme les comptes d'autres utilisateurs, les fichiers sensibles, ou modifier des données et des droits d'accès.
 
-5) Attaques de force brute, cette technique consiste à tenter une multitude de combinaison pour deviner un mot de passe ou une clé secrète. Pour s'en protéger on peut limiter le nombre de tentative de connexion au serveur, forcer les utilisateur à utiliser des mots de passe forts ( plusieurs caractères de tout types d'au moins 12 caractères). Mettre des captcha ou double authentification à fin de contrer les attaques automatisés.
+4) Attaques de brut force
 
-6) Vol de session, utilisé des cookies sécuriser pour s'assurer que les cookies ne sont envoyés que par connexion HTTPS sécurisée. Générer des identifiants de session aléatoire ou token et valider les identifiant à chaque session.
+Cette technique consiste à tenter une multitude de combinaison pour deviner un mot de passe ou une clé secrète. Pour s'en protéger on peut limiter le nombre de tentative de connexion au serveur, forcer les utilisateur à utiliser des mots de passe forts ( plusieurs caractères de tout types d'au moins 12 caractères). Mettre des captcha ou double authentification à fin de contrer les attaques automatisés.
+
+5) Vol de session
+
+Utilisé des cookies sécuriser pour s'assurer que les cookies ne sont envoyés que par connexion HTTPS sécurisée. Générer des identifiants de session aléatoire ou token et valider les identifiant à chaque session.
 
 ## Solution possible à mettre en place
 
@@ -44,10 +44,9 @@ Un contrôle d'accès est essentiel pour gérer l'accès aux contenus en fonctio
 | Menace |Probabilité  	|Impact|  Estimation du risque|   Contre mesure| 
 |---   |---	|---	|---	|---	|
 | DOS/DDOS|   Forte|  Moyen	|   Moyen	|   FireWall | 
-|Injection SQL|  Forte |  Fort |   Fort	|   Utilisation ORM | 
 |HTTP|  Moyenne |   	Fort	|   Faible |   Chiffrement, utilisation de certificat HTTPS	|
 | Brocken accès control|   Faible|   	Fort	   | Fort	|   contrôle d'accès |
-| Attaques de force brute |   Forte|   	Fort	|  Fort	| Forcer des mots de passe forts |
+| Attaques de brut force |   Forte|   	Fort	|  Fort	| Forcer des mots de passe forts |
 | Vol de session |   Moyenne|   	Fort	|  Fort	| Chiffrement, utilisation de certificat HTTPS |
 
 ## Solution mise en place
