@@ -37,8 +37,39 @@ Pour la base de données:
 * Le fichier `setup` contient les instructions à suivre pour se connecter au service mysql.
 
 ## Mise à jour:
-* La procédure de mise à jour du SOA interne est la même que pour le [
-* La procédure de mise à jour de l'intranet est la même que pour le 
+* La procédure pour mettre à jour le SOA interne est la suivante 👍 # Maintenance
+
+### Procédure pour lancer le serveur
+
+Il faut définir un [Dockerfile ](https://github.com/MagnesSimon/AdminSystem2021/blob/main/dns/Dockerfile) dans lequel on installe un serveur DNS bind9 et on ajoute nos fichiers de configuration.
+
+Pour construire le container:<br>
+`docker build -t nomImage:latest ./Chemin/Dockerfile/` ou `Docker build -t nomImage:latest https://url/du/docker/surDockerHub`
+
+Pour lancer le container: <br>
+`docker run -idt --name nomContainer --net=host nomImage:latest`
+
+Pour arrêter le container:<br>
+`docker stop nomContainer`
+
+Pour supprimer le container: <br>
+`docker container rm nomContainer`
+* La procédure de mise à jour de l'intranet est ;
+
+Tout d'abord définir le Dockerfile dans le quel on va installer un serveur WEB sous Apache, on y ajoutera nos fichiers de configuration par la suite.
+
+Pour construire le container:<br>
+`docker build -t nomImage:latest ./Chemin/Dockerfile/` 
+
+Pour lancer le container: <br>
+`docker run -t -d --name nomContainer --net=host nomImage:latest`
+
+Pour arrêter le container:<br>
+`docker stop nomContainer`
+
+Pour supprimer le container: <br>
+`docker container rm nomContainer`
+
 
 * Pour mettre à jour la base de données:<br>
 `service mysql stop`<br>
