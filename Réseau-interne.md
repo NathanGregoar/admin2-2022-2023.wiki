@@ -29,7 +29,7 @@ Les configurations du SOA interne se trouvent dans le dossier `/dns/interne`. Le
 Ce dossier est organisé de la même manière que le dossier [/dns/externe](https://github.com/MagnesSimon/AdminSystem2021/wiki/Documentation-DNS)<br>
 
 Les configuration de l'intranet se trouvent dans le dossier `/web`. <br>
-L'explication de l'organisation du serveur web est disponible [ici](https://github.com/MagnesSimon/AdminSystem2021/wiki/Documentation-WEB)<br>
+
 
 Pour la base de données:
 * Le fichier `mysql.cnf` contient les options de configuration de la base de données.
@@ -37,8 +37,8 @@ Pour la base de données:
 * Le fichier `setup` contient les instructions à suivre pour se connecter au service mysql.
 
 ## Mise à jour:
-* La procédure de mise à jour du SOA interne est la même que pour le [SOA externe](https://github.com/MagnesSimon/AdminSystem2021/wiki/Documentation-DNS)
-* La procédure de mise à jour de l'intranet est la même que pour le [serveur web](https://github.com/MagnesSimon/AdminSystem2021/wiki/Documentation-WEB)
+* La procédure de mise à jour du SOA interne est la même que pour le [
+* La procédure de mise à jour de l'intranet est la même que pour le 
 
 * Pour mettre à jour la base de données:<br>
 `service mysql stop`<br>
@@ -47,8 +47,8 @@ Pour la base de données:
 `service mysql start`<br>
 
 ## Ajout suppression modification
-* La procédure à suivre pour le SOA interne est la même que pour le [SOA externe](https://github.com/MagnesSimon/AdminSystem2021/wiki/Documentation-DNS)
-* La procédure à suivre pour l'intranet est la même que pour le [serveur web](https://github.com/MagnesSimon/AdminSystem2021/wiki/Documentation-WEB)
+* La procédure à suivre pour le SOA interne est la même que pour le 
+* La procédure à suivre pour l'intranet est la même que pour le 
 
 ### Pour la base de données
 * Dans le fichier mysql.cnf, on peut ajouter ou supprimer un user de la base de données avec la commande CREATE user, DELETE user.
