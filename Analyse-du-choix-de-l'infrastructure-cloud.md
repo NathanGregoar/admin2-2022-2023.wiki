@@ -34,11 +34,11 @@ Inconvénients
 * Flexibilité: En simplifiant les configurations pour les rendre plus conviviales cela peut limiter certaines options de personnalisation avancées disponibles dans d'autres plateformes cloud.
 
 # Comparatif
-| Solution | Coût	| Complexité |  
-|---   |---	|---	|
-| AWS|   Gratuit | Base de base, augmente rapidement|   Forte |  
-|Microsoft Azure |  Elevé|   	Forte|   
-|DigitalOcean|  Faible|   Raisonable|   
+| Solution | Coût	| Complexité |  Gamme d'offre
+|---   |---	|---	|--- |
+| AWS|  Bas de base, augmente rapidement|   Forte |  Complet, dispose de tout les services |
+|Microsoft Azure |  Elevé|   	Forte|    Complet, dispose de tout les services  |
+|DigitalOcean|  Faible|   Raisonable|   Faible, service de base |
 
 
 # Notre choix s'est porté sur DigitalOcean
