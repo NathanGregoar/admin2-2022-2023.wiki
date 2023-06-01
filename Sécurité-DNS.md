@@ -16,6 +16,19 @@ Les attaques par amplification DNS en sont un exemple parfait. Les attaquants ut
 * **Solution:** Certains pare-feu peuvent être configurés pour reconnaître et arrêter les attaques DDoS au fur et à mesure qu’elles se produisent en supprimant des paquets artificiels essayant d’inonder les systèmes sur le réseau.<br>
 Une autre façon de lutter contre les attaques DDoS consiste à héberger notre architecture sur plusieurs serveurs. De cette façon, si un serveur devient surchargé, un autre serveur sera toujours disponible. Si l’attaque est faible, les adresses IP d’envoi du trafic peuvent être bloquées. En outre, une augmentation de la bande passante du serveur peut lui permettre d’absorber une attaque.
 
+
+### Fuite de données sensible
+* Le serveur DNS contient des informations sensible comme les enregistrements de zone et adresse ip interne. La fuite de ses informations compromet la sécurité des systèmes et la confidentialité.
+* **Solution:** Restreindre l'accès aux informations sensibles en utilisant des contrôles d'accès et des permissions appropriées.
+Cryptage des communications entre les serveurs DNS pour protéger les données en transit.
+Mise en œuvre de bonnes pratiques de gestion des logs pour enregistrer les activités et détecter les éventuelles fuites d'informations.
+
+### Redirection de trafic
+* Les personnes attaquant le serveurs DNS peuvent rediriger le trafic vers des serveurs malveillants et obtenir toutes les informations.
+* **Solution:** Configuration de serveurs DNS sécurisés pour les requêtes DNS récursives.
+Utilisation de connexions sécurisées (SSL/TLS) pour les communications DNS afin de prévenir l'interception et la manipulation du trafic.
+Surveillance régulière des activités du serveur DNS pour détecter les anomalies et les tentatives de redirection de trafic.
+
 ## Les sécurités mises en place et configuration
 
 Dans le but de se protéger de plusieurs problèmes de sécurité liés au protocole DNS, nous avons mis en place DNSsec ainsi que la désactivation du transfert de zone. <br><br>
@@ -50,3 +63,12 @@ Dans le but de se protéger de plusieurs problèmes de sécurité liés au proto
 > `}`<br>
 
 **6. Une fois ces étapes faites, effectuer un restart du container Docker puis tester à l'aide de la commande dig ou un mxtool
+
+# Tableau des risques
+| Menace |Probabilité  	|Impact|  Estimation du risque|   Contre mesure| 
+|---   |---	|---	|---	|---	|
+| DNS Cache Poisoning and Spoofing |   Forte|  Moyen	|   Moyen	|   FireWall, mise à jour réguliere | 
+|Attaque DDoS et par amplification|  Forte |  Fort |   Fort	|   Firewall | 
+|Fuite d'informations sensibles|  Forte |  Fort |   Fort	|   HTPPS| 
+|Redirection de trafic|  Forte |  Fort |   Fort	|   HTTPS| 
+
