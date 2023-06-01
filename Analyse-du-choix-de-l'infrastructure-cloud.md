@@ -12,6 +12,7 @@ Inconvénients:
 * Très complexes à prendre en main, au vu de la diversité des service proposée chez AWS, l'apprentisage pour une utilisation et configuration optimale est assez longue et compliquée.
 * Dépendance à AWS, vu qu'il proposent tout les service, en cas de changement d'hébergeur la migrations des données peut être plus complexe.
 * LE coût peut vite s'avérer élevé, la tarification à l'utilisation est avantageuse mais elle peut aussi vite devenir importante lorsque l'on emploie plusieurs service avec une utilisation excessive
+<br>
 Microsoft Azure
 <br>
 Les services Microsoft Azure ont comme avantages :
@@ -21,7 +22,9 @@ Les services Microsoft Azure ont comme avantages :
 Inconvéninents : 
 * Complexité initiale : il peut y avoir un apprentissage initiale complexe pour comprendre et configurer correctement l'infrastructure Azure. La gestion des ressources peut égalament être complexe, en particulier pour les déploiements.
 *  Dépendance à Azure, vu qu'il proposent tout les service, en cas de changement d'hébergeur la migrations des données peut être plus complexe.
-* DigitalOcean
+<br>
+DigitalOcean
+<br>
 Avantages : 
 * Simplicité d'utilisation : DigitalOcean se distingue par sa simplicité d'utilisation. Leur interface utilisateur conviviale et leur documentation détaillée facilitent la création, la configuration et la gestion des ressources cloud.
 * Mise en place rapide : Déploiement rapidement des serveurs virtuels en quelques minutes. Ce qui permet de gagner du temps lors du déploiement de nouvelles applications ou de la mise à jour des ressources existantes.
