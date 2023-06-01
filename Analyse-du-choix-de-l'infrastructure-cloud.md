@@ -2,12 +2,12 @@
 
 ### AWS
 <br>
-Les services AWS ont comme avantages :
+Les services AWS ont comme avantages 
 * Permet d'ajuster rapidement ses ressources, augmenter ou diminuer la rapidité de calcul ou l'espace de stockage.
 * Fiabilité élevée, AWS à une infrastructure mondiale étendue, avec des centres dans plusieurs partie du monde, offrant un temps d'arrêt réduit grâce à cette redondance.
 * Sécurité, AWS met en place une sécurité avancée pour protéger les données et applications. Ils proposent entre autre, l'authentification double facteur, gestion des clés, chiffrement.
 <br>
-Inconvénients : 
+Inconvénients  
  * Très complexes à prendre en main, au vu de la diversité des service proposée chez AWS, l'apprentisage pour une utilisation et configuration optimale est assez longue et compliquée.
  * Dépendance à AWS, vu qu'il proposent tout les service, en cas de changement d'hébergeur la migrations des données peut être plus complexe.
  * LE coût peut vite s'avérer élevé, la tarification à l'utilisation est avantageuse mais elle peut aussi vite devenir importante lorsque l'on emploie plusieurs service avec une utilisation excessive
@@ -15,11 +15,11 @@ Inconvénients :
 
 ### Microsoft Azure
 <br>
-Les services Microsoft Azure ont comme avantages :
+Les services Microsoft Azure ont comme avantages 
 * Large gamme de service comme le stockage, base de données ou l'intelligence artificielle
 * Intégration des outils Microsoft, si on utilise déjà un ou des services Microsoft comme Windows Server, Active Directry, etc... Azure assure un intégration aisé de ces outils.
 * Sécurité avancée : Azure offre des fonctionnalités de sécurité avancées, telles que le chiffrement des données au repos et en transit, la gestion des identités et des accès à fin de garantir la sécurité des données et des applications.
-Inconvéninents : 
+Inconvéninents  
 * Complexité initiale : il peut y avoir un apprentissage initiale complexe pour comprendre et configurer correctement l'infrastructure Azure. La gestion des ressources peut égalament être complexe, en particulier pour les déploiements.
 *  Dépendance à Azure, vu qu'il proposent tout les service, en cas de changement d'hébergeur la migrations des données peut être plus complexe.
 
