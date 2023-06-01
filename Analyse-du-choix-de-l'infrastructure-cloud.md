@@ -1,7 +1,6 @@
 ## Solutions possibles
 
-###
-AWS, Service proposé par la société Amazon, ils proposent plusieurs type de service dont EC2 pour les machines virtuelles ou S3 pour le stockage plus lent, d'image par exemple. 
+### AWS, Service proposé par la société Amazon, ils proposent plusieurs type de service dont EC2 pour les machines virtuelles ou S3 pour le stockage plus lent, d'image par exemple. 
 <br>
 Les services AWS ont comme avantages :
 * Permet d'ajuster rapidement ses ressources, augmenter ou diminuer la rapidité de calcul ou l'espace de stockage.
@@ -13,7 +12,8 @@ Inconvénients :
  * Dépendance à AWS, vu qu'il proposent tout les service, en cas de changement d'hébergeur la migrations des données peut être plus complexe.
  * LE coût peut vite s'avérer élevé, la tarification à l'utilisation est avantageuse mais elle peut aussi vite devenir importante lorsque l'on emploie plusieurs service avec une utilisation excessive
 <br>
-Microsoft Azure
+
+### Microsoft Azure
 <br>
 Les services Microsoft Azure ont comme avantages :
 * Large gamme de service comme le stockage, base de données ou l'intelligence artificielle
@@ -22,8 +22,8 @@ Les services Microsoft Azure ont comme avantages :
 Inconvéninents : 
 * Complexité initiale : il peut y avoir un apprentissage initiale complexe pour comprendre et configurer correctement l'infrastructure Azure. La gestion des ressources peut égalament être complexe, en particulier pour les déploiements.
 *  Dépendance à Azure, vu qu'il proposent tout les service, en cas de changement d'hébergeur la migrations des données peut être plus complexe.
-<br>
-DigitalOcean
+
+### DigitalOcean
 <br>
 Avantages : 
 * Simplicité d'utilisation : DigitalOcean se distingue par sa simplicité d'utilisation. Leur interface utilisateur conviviale et leur documentation détaillée facilitent la création, la configuration et la gestion des ressources cloud.
@@ -35,6 +35,6 @@ Inconvénients :
 
 ### Notre choix c'est porté sur DigitalOcean
 
-Pour la faciliter d'apprentissage en comparaison des autres services cité ci dessus. Il nous permettait également en tant qu'étudiant de bénéficier de crédits gartuits pour implémenter nos service. En ayant commencer le projet un peu en retard nous nous sommes également dirigé vers DigitalOcean et non Azure car nous avons appris qu'il bloquait le port 25 utile au service mail. Nous avons également trouve l'interface de DigitalOcean simple et efficace pour la configuration de base et obtenir le serveur.
+* Pour la faciliter d'apprentissage en comparaison des autres services cité ci dessus. Il nous permettait également en tant qu'étudiant de bénéficier de crédits gartuits pour implémenter nos service. En ayant commencer le projet un peu en retard nous nous sommes également dirigé vers DigitalOcean et non Azure car nous avons appris qu'il bloquait le port 25 utile au service mail. Nous avons également trouve l'interface de DigitalOcean simple et efficace pour la configuration de base et obtenir le serveur.
 
 
