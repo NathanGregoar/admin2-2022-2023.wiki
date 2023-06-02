@@ -74,6 +74,9 @@ Dans le but de se protéger de plusieurs problèmes de sécurité liés au proto
 
 # Sources 
 * https://chat.openai.com/
-* https://www.cloudflare.com/fr-fr/learning/dns/dns-cache-poisoning/
-* https://www.cloudflare.com/fr-fr/learning/ddos/dns-amplification-ddos-attack/
+* Cloudflare. (n.d.). DNS Cache Poisoning. Provenant de https://www.cloudflare.com/fr-fr/learning/dns/dns-cache-poisoning/
+* Cloudflare. (n.d.). dns-amplification-ddos-attack. Provenant de https://www.cloudflare.com/fr-fr/learning/ddos/dns-amplification-ddos-attack/
+* Wikipedia. (n.d.). fr.wikipedia.org. Provenant de https://fr.wikipedia.org/wiki/Attaque_par_d%C3%A9ni_de_service
 * https://fr.wikipedia.org/wiki/Attaque_par_d%C3%A9ni_de_service
+* https://www.akamai.com/fr/blog/trends/dnssec-how-it-works-key-considerations
+* https://www.skyminds.net/serveur-dedie-mettre-en-place-dnssec/
