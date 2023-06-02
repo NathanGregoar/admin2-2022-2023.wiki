@@ -44,13 +44,13 @@ Dans le but de se protéger de plusieurs problèmes de sécurité liés au proto
 
 **3. A présent nous allons devoir générer une paire de clé privé/public "Key Signing Key" et une nouvelle paire privé/public "Zone Signing Key".
    Pour cela il suffit de taper les commandes suivantes directement dans le container /etc/bind/.<br>**
- > `dnssec-keygen -a RSASHA256 -b 2048 -f KSK l1-5.ephec-ti.be`
- > `dnssec-keygen -a RSASHA256 -b 1024 l1-1.ephec-ti.be`
+ > `dnssec-keygen -a RSASHA256 -b 2048 -f KSK m2-5.ephec-ti.be`
+ > `dnssec-keygen -a RSASHA256 -b 1024 m2-5.ephec-ti.be`
 
 **4. Maintenant les deux paires privé/public créés, nous allons copier le nom des deux .key et les insérer comme ci-dessous dans le bas de notre fichier de zone (pour nous db.l1-5.ephec-ti.be)<br>**
 
-> `$INCLUDE Kl1-5.ephec-ti.be.+007+00810.key`
-> `$INCLUDE Kl1-5.ephec-ti.be.+007+58100.key`
+> `$INCLUDE m2-5.ephec-ti.be.+007+00810.key`
+> `$INCLUDE m2-5.ephec-ti.be.+007+58100.key`
 
 **5. Tout est en place, nous pouvons donc créer la copie signée de notre fichier de zone pour ensuite aller la déclarer à la place de l'ancienne dans notre zone.<br>**
 * Exécuter la commande suivante en remplaçant ce qu'il faut pour générer la copie signée:<br>
@@ -58,8 +58,8 @@ Dans le but de se protéger de plusieurs problèmes de sécurité liés au proto
 * Dans le named.conf.local, ajouté signed à la suite de votre fichier de zone pour que cela corresponde au nom du fichier signé.<br>
 > `zone "l1-1.ephec-ti.be" IN {`
 >    `type master;`
->    `//file "l1-1.ephec-ti.be";`
->    `file "l1-1.ephec-ti.be.signed";`
+>    `//file "m2-5.ephec-ti.be";`
+>    `file "m2-5.ephec-ti.be.signed";`
 > `}`<br>
 
 **6. Une fois ces étapes faites, effectuer un restart du container Docker puis tester à l'aide de la commande dig ou un mxtool
@@ -72,3 +72,8 @@ Dans le but de se protéger de plusieurs problèmes de sécurité liés au proto
 |Fuite d'informations sensibles|  Forte |  Fort |   Fort	|   HTPPS| 
 |Redirection de trafic|  Forte |  Fort |   Fort	|   HTTPS| 
 
+# Sources 
+* https://chat.openai.com/
+* https://www.cloudflare.com/fr-fr/learning/dns/dns-cache-poisoning/
+* https://www.cloudflare.com/fr-fr/learning/ddos/dns-amplification-ddos-attack/
+* https://fr.wikipedia.org/wiki/Attaque_par_d%C3%A9ni_de_service
