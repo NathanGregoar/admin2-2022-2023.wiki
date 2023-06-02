@@ -63,3 +63,5 @@ Une fois la vérification effectuer nous recevons alors le certificat, il ne res
 * (consulter le 1 juin 2023) Kaspersky Lab. DDoS attacks. https://www.kaspersky.fr/resource-center/threats/ddos-attacks
 * (consulter le 1 juin 2023) Wikipedia.org Attaque_par_force_brute. https://fr.wikipedia.org/wiki/Attaque_par_force_brute
 * (consulter le 1 juin 2023) portswigger.net web-security/access-control. https://portswigger.net/web-security/access-control
+* https://zerossl.com/
+
