@@ -45,4 +45,10 @@ Inconvénients
 
 * Pour la faciliter d'apprentissage en comparaison des autres services cité ci dessus. Il nous permettait également en tant qu'étudiant de bénéficier de crédits gratuits pour implémenter nos service. En ayant commencer le projet un peu en retard nous nous sommes également dirigé vers DigitalOcean et non Azure car nous avons appris qu'il bloquait le port 25 utile au service mail. Nous avons également trouve l'interface de DigitalOcean simple et efficace pour la configuration de base et obtenir le serveur.
 
+#Sources 
+
+* https://chat.openai.com/
+* (consulter le 1 juin 2023) aws. (n.d.). aws.amazon.com. https://aws.amazon.com/fr/
+* (consulter le 1 juin 2023) digitalOcean. (n.d.). digitalocean.com. https://www.digitalocean.com/
+* (consulter le 1 juin 2023) micrsoft azure. (n.d.). v. https://azure.microsoft.com/fr-fr
 
