@@ -122,6 +122,6 @@ comment installer tcpdump ?
 
 
 # Sources
-* NeptuneT. (2023, mai 15). Titre de la page. Récupéré de https://neptunet.fr/messagerie-debian/
-* Postfix.org (2023, mai 15). Titre de la page. Récupéré de https://www.postfix.org/DEBUG_README.html
-* Postfix.org (2023, mai 15). Titre de la page. Récupéré de https://www.postfix.org/documentation.html
+* NeptuneT. (2023, mai 15). messagerie-debian. Récupéré de https://neptunet.fr/messagerie-debian/
+* Postfix.org (2023, mai 15). DEBUG_README.html. Récupéré de https://www.messagerie-debian/DEBUG_README.html
+* Postfix.org (2023, mai 15). documentation.html. Récupéré de https://www.postfix.org/documentation.html
