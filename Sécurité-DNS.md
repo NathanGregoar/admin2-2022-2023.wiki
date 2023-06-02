@@ -74,9 +74,9 @@ Dans le but de se protéger de plusieurs problèmes de sécurité liés au proto
 
 # Sources 
 * https://chat.openai.com/
-* Cloudflare. (n.d.). DNS Cache Poisoning. Provenant de https://www.cloudflare.com/fr-fr/learning/dns/dns-cache-poisoning/
-* Cloudflare. (n.d.). dns-amplification-ddos-attack. Provenant de https://www.cloudflare.com/fr-fr/learning/ddos/dns-amplification-ddos-attack/
-* Wikipedia. (n.d.). fr.wikipedia.org. Provenant de https://fr.wikipedia.org/wiki/Attaque_par_d%C3%A9ni_de_service
-* https://fr.wikipedia.org/wiki/Attaque_par_d%C3%A9ni_de_service
-* https://www.akamai.com/fr/blog/trends/dnssec-how-it-works-key-considerations
-* https://www.skyminds.net/serveur-dedie-mettre-en-place-dnssec/
+* (Consulter le 1 Juin 2023) Cloudflare. (n.d.). DNS Cache Poisoning. https://www.cloudflare.com/fr-fr/learning/dns/dns-cache-poisoning/
+* (Consulter le 1 Juin 2023) Cloudflare. (n.d.). dns-amplification-ddos-attack. https://www.cloudflare.com/fr-fr/learning/ddos/dns-amplification-ddos-attack/
+* (Consulter le 1 Juin 2023) Wikipedia. (n.d.). Attaque par déni de service. https://fr.wikipedia.org/wiki/Attaque_par_d%C3%A9ni_de_service
+* (Consulter le 1 Juin 2023) akamai.com/. (n.d.). dnssec-how-it-works-key-considerations. https://www.akamai.com/fr/blog/trends/dnssec-how-it-works-key-considerations
+* (Consulter le 1 Juin 2023) skyminds.net. (n.d.). serveur-dedie-mettre-en-place-dnssec. https://www.skyminds.net/serveur-dedie-mettre-en-place-dnssec/
+
