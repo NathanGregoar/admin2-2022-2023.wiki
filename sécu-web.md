@@ -16,7 +16,7 @@ Replay attack : Envoi répété de requêtes dans de courts intervalles de temps
 
 Le protocole HTTP envoie les données en clair sur le réseau. N'importe qui se placent entre l'utilisateur et le serveur web pourrait récupérer les requêtes qui y sont envoyées et en faire ce qu'ils en souhaitent. HTTPS est donc obligatoire à mettre en place.
 
-3) Brocken accès control
+3) Brocken acces control
 
 Un contrôle d'accès est essentiel pour gérer l'accès aux contenus en fonction des autorisations. En l'absence de cette protection, des failles de sécurité peuvent être exploitées par des attaquants. Ils peuvent ainsi accéder à des fonctionnalités ou des données non autorisées, comme les comptes d'autres utilisateurs, les fichiers sensibles, ou modifier des données et des droits d'accès.
 
@@ -56,3 +56,10 @@ HTTPS : Sécurise les communications entre un client et un serveur web en utilis
 En mettant en place HTTPS, les sites web renforcent la confiance des utilisateurs et offrent une expérience en ligne plus sécurisée.
 Nous avons mis en place HTTPS à l'aide de zeroSSL, pour ce faire nous avons du nous créer un compte sur zeroSSL pour pouvoir générer une demande de certificat. Notre domaine à du être vérifier par zeroSSL via un enregistrement DNS, cela leur permet de s'assurer que nous sommes bien propriétaire du domaine.
 Une fois la vérification effectuer nous recevons alors le certificat, il ne reste alors plus qu'a préciser le chemin vers ce certificat et le copier grâce au Dockerfile dans le fichier "etc/ssl/ et etc/ssl/private/".
+
+# Sources
+
+* https://chat.openai.com/
+* (consulter le 1 juin 2023) Kaspersky Lab. DDoS attacks. https://www.kaspersky.fr/resource-center/threats/ddos-attacks
+* (consulter le 1 juin 2023) Wikipedia.org Attaque_par_force_brute. https://fr.wikipedia.org/wiki/Attaque_par_force_brute
+* (consulter le 1 juin 2023) portswigger.net web-security/access-control. https://portswigger.net/web-security/access-control
